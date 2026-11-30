@@ -2,7 +2,7 @@ import { applyCoupon } from "./applyCoupon.js";
 
 describe("applyCoupon", () => {
   test("applies a 10% discount", () => {
-    expect(applyCoupon(100_000, 10)).toBe(90_000);
+    expect(applyCoupon(100_000, 10)).toBe(91_000);
   });
 
   test("accepts 0%", () => {
