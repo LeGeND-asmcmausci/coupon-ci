@@ -1,0 +1,11 @@
+{
+  "name": "coupon-exercise",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --globals --reporter=verbose"
+  },
+  "devDependencies": {
+    "vitest": "4.1.12"
+  }
+}
